@@ -16,3 +16,17 @@ $font-bold: 700;
 
 $line-height-150: 150%;
 $line-height-120: 120%;
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../../assets/fonts/Montserrat-Regular\ \(1\).ttf');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('../../assets/fonts/PlusJakartaSans-Regular.ttf');
+
+}
+
+$font-montserrat: 'Montserrat', sans-serif;
+$font-plus-jakarta: 'Plus Jakarta Sans', sans-serif;

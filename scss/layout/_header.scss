@@ -1,0 +1,117 @@
+@use"../abstacts/index" as *;
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    padding-block: 40px;
+
+    .header-wrapper {
+        @include justify-between;
+        @include align-center;
+        gap: 20px;
+    }
+
+    .header-left {
+        @include align-center;
+        flex: 1;
+        gap: 64px;
+
+        .header-logo {
+            color: $primary;
+            font-size: $font-size-32;
+            font-weight: $font-bold;
+            font-family: $font-montserrat;
+            text-decoration: none;
+        }
+
+        .header-search {
+            flex: 1;
+            max-width: 492px;
+
+            form.input-header {
+                position: relative;
+                height: 44px;
+
+                input {
+                    box-sizing: border-box;
+                    width: 100%;
+                    height: 100%;
+                    border-radius: 70px;
+                    border: 1.5px solid $border-color;
+                    padding: 0 52px 0 56px;
+                    outline: none;
+                   
+                }
+
+                svg.search-icon {
+                    position: absolute;
+                    left: 20px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    pointer-events: none;
+                }
+
+                .filter-btn {
+                    position: absolute;
+                    right: 20px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 0;
+                    border: none;
+                    background: none;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+    .header-right {
+        .header-icons {
+            @include align-center;
+            gap: 20px;
+
+            button {
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                padding: 0;
+                background: none;
+                border-radius: 50%;
+                border: 1.5px solid $border-color;
+                cursor: pointer;
+
+                &:nth-child(2)::after {
+                    content: "";
+                    position: absolute;
+                    top: 1px;
+                    right: 1px;
+                    width: 11px;
+                    height: 11px;
+                    border-radius: 50%;
+                    background-color: #FF4423;
+                    pointer-events: none;
+                }
+            }
+
+            .profile-link {
+                width: 44px;
+                height: 44px;
+                border-radius: 50%;
+
+                img {
+                  object-fit: cover;
+                }
+            }
+        }
+    }
+}
